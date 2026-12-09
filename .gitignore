@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+credentials.json
+*.credentials.json
+execution-data/
+exports/private/
+*.log
+.DS_Store
+Thumbs.db
